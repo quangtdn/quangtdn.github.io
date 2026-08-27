@@ -31,5 +31,4 @@ Selected mentoring outcomes include:
 - **Tuan Dung Nguyen**, ANU graduate - coauthor on optimal transport and carbon-dynamics research; subsequently entered the University of Pennsylvania Computer Science Ph.D. program.
 - **Nhan Khanh Le**, TUM graduate - coauthor on secure federated XGBoost.
 - **Iain Weissburg**, UC Santa Barbara graduate - coauthor on fault-tolerant scientific computing; subsequently joined NVIDIA.
-- **Son Hoang Pham**, UMass Amherst undergraduate - coauthor on computational partial optimal transport.
 - **Bach Vu**, Hanoi University of Science and Technology undergraduate - coauthor on few-shot action recognition.
