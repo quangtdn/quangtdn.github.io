@@ -23,7 +23,7 @@ repository               : "quangtdn/quangtdn.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           :
+  avatar           : "quang.png"
   name             : "Quang Minh Nguyen"
   pronouns         : # example: "she/her"  
   bio              : "Ph.D. student in Electrical Engineering and Computer Science at MIT"

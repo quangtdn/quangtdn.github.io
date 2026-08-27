@@ -8,11 +8,11 @@ For citation metrics and the latest updates, see my [Google Scholar profile](htt
 
 ## Journal articles
 
-**[J1]** **Q. M. Nguyen** and E. Modiano, "A QoS Framework for Service Provision in Multi-Infrastructure-Sharing Networks," accepted with minor revision to *IEEE/ACM Transactions on Networking*, 2025. Invited for fast-tracked publication.
+**[J1]** **Q. M. Nguyen** and E. Modiano, "A QoS Framework for Service Provision in Multi-Infrastructure-Sharing Networks," accepted with minor revision to *IEEE/ACM Transactions on Networking*, 2025. <span class="publication-note">[Invited for fast-tracked publication]</span>
 
 **[J2]** **Q. M. Nguyen**, R. Berry, and E. Modiano, "Stochastic Network Utility Maximization in Strategic Queueing Systems: A Game-Theoretic Approach," *Proceedings of the ACM on Measurement and Analysis of Computing Systems*, 2026.
 
-**[J3]** N. B. Nguyen, M. Migliavacca, M. Bassiouni, D. D. Baldocchi, L. A. Gherardi, J. K. Green, D. Papale, M. Reichstein, K.-H. Cohrs, A. Cescatti, T. D. Nguyen, H. H. Nguyen, **Q. M. Nguyen**, and T. F. Keenan, "Widespread Underestimation of Rain-Induced Soil Carbon Emissions from Global Drylands," *Nature Geoscience*, 2025. **2025 FLUXNET Paper of the Year.**
+**[J3]** N. B. Nguyen, M. Migliavacca, M. Bassiouni, D. D. Baldocchi, L. A. Gherardi, J. K. Green, D. Papale, M. Reichstein, K.-H. Cohrs, A. Cescatti, T. D. Nguyen, H. H. Nguyen, **Q. M. Nguyen**, and T. F. Keenan, "Widespread Underestimation of Rain-Induced Soil Carbon Emissions from Global Drylands," *Nature Geoscience*, 2025. <span class="publication-note">[2025 FLUXNET Paper of the Year]</span>
 
 **[J4]** **Q. M. Nguyen** and E. Modiano, "Optimal Control for Distributed Wireless SDN: Theory and Architecture," *IEEE/ACM Transactions on Networking*, 2025.
 
@@ -28,13 +28,13 @@ For citation metrics and the latest updates, see my [Google Scholar profile](htt
 
 ## Conference and workshop papers
 
-**[C2]** **Q. M. Nguyen** and E. Modiano, "A QoS Framework for Service Provision in Multi-Infrastructure-Sharing Networks," *ACM MobiHoc*, 2025. **Best Paper Runner-Up Award.**
+**[C2]** **Q. M. Nguyen** and E. Modiano, "A QoS Framework for Service Provision in Multi-Infrastructure-Sharing Networks," *ACM MobiHoc*, 2025. <span class="publication-note">[ACM MobiHoc 2025 Best Paper Runner-Up Award]</span>
 
 **[C3]** **Q. M. Nguyen**, L. M. Nguyen, and S. Das, "Correlated Attention in Transformers for Multivariate Time Series," *IEEE ICASSP*, 2025.
 
 **[C4]** B. Vu, H. Nguyen, **Q. M. Nguyen**, D. Le, H. Pham, P. L. Nguyen, and L. M. Nguyen, "FTP-FSAR: Foundation Model and Temporal Priors-Guided Transductive Few-Shot Action Recognition," *IEEE ICASSP*, 2025.
 
-**[C5]** A. D. Nguyen, T. D. Nguyen, **Q. M. Nguyen**, H. H. Nguyen, L. M. Nguyen, and K.-C. Toh, "On Partial Optimal Transport: Duality, Gradient Methods and Infeasibility of Sinkhorn," *AAAI*, 2024, oral presentation. **INFORMS 2024 Undergraduate Operations Research Prize.**
+**[C5]** A. D. Nguyen, T. D. Nguyen, **Q. M. Nguyen**, H. H. Nguyen, L. M. Nguyen, and K.-C. Toh, "On Partial Optimal Transport: Duality, Gradient Methods and Infeasibility of Sinkhorn," *AAAI*, 2024, oral presentation. <span class="publication-note">[INFORMS 2024 Undergraduate Operations Research Prize]</span>
 
 **[C6]** **Q. M. Nguyen** and E. Modiano, "Linear-Time Scheduling for Time-Varying Wireless Networks via Randomization," *IEEE Allerton*, 2024.
 

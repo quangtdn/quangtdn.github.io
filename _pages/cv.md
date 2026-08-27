@@ -1,7 +1,9 @@
 ---
-permalink: /cv/
-title: "Curriculum Vitae"
+permalink: /bio/
+title: "Bio"
 author_profile: true
+redirect_from:
+  - /cv/
 ---
 
 ## Education

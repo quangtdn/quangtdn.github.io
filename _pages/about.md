@@ -7,13 +7,13 @@ redirect_from:
   - /about.html
 ---
 
-I'm a Ph.D. student in Electrical Engineering and Computer Science at MIT, where I'm fortunate to be advised by [Prof. Eytan Modiano](https://modiano.mit.edu/). At MIT, I also earned my S.M. in Electrical Engineering and Computer Science, with a thesis on the theory and implementation of optimal control for wireless software-defined networks. Before coming to MIT, I completed a B.S. (Honors) double degree in Computer Science and Applied Mathematics at the National University of Singapore.
+I'm a Ph.D. student in Electrical Engineering and Computer Science at MIT, where I'm fortunate to be advised by [Prof. Eytan Modiano](https://modiano.mit.edu/). Before coming to MIT, I completed a B.S. (Honors) double degree in Computer Science and Applied Mathematics at the National University of Singapore.
 
 My research lies at the intersection of network control, optimization, and machine learning, with a particular focus on developing rigorous and practical methods for large-scale computing and communication systems. I study next-generation network architectures and control, AI for science and sustainable computing, and optimization methods for machine-learning applications.
 
 More broadly, I enjoy working on problems where new algorithmic ideas can directly improve the reliability, efficiency, and sustainability of real systems. My work has taken me from distributed wireless networks and strategic queueing systems to scientific time-series modeling, fault-tolerant computing, optimal transport, and secure distributed learning.
 
-[Research overview](/research/){: .btn .btn--primary} [Publications](/publications/){: .btn} [Web CV](/cv/){: .btn}
+[Research overview](/research/){: .btn .btn--primary} [Publications](/publications/){: .btn} [Bio](/bio/){: .btn}
 
 ## News
 

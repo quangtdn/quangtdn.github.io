@@ -13,7 +13,7 @@ My research develops algorithmic foundations for decision-making and computation
 
 ## Architecture and optimal control for next-generation networks
 
-Modern networks must support heterogeneous applications while operating under dynamic conditions, partial information, and increasingly distributed control architectures. I develop network-control methods that align with these practical constraints while retaining analytical guarantees.
+Classical optimal network control algorithms were often tailored to traditional architectures and relied on simplified assumptions about network requirements and conditions. However, the emergence of large-scale NextG networks with new architectures and stringent performance demands has rendered many conventional approaches to network management ineffective for real-world deployment. My first research direction focuses on developing algorithms that align with modern network architectures, are capable of handling complex and dynamic environments, and remain robust even in the presence of strategic behaviors.
 
 Current themes include:
 
@@ -26,9 +26,9 @@ Representative venues include *IEEE/ACM Transactions on Networking*, *Proceeding
 
 ## AI for science and sustainable computing
 
-Large-scale data processing and scientific computing create both new opportunities for discovery and growing demands for reliable, resource-efficient computation. I develop learning models and algorithms that support scientific applications while reducing waste from inaccurate models and system failures.
+Massive data processing from data centers and large AI models has led to a surge in energy consumption and global CO2 emissions, thereby raising concerns about the environmental impact and contribution to climate change. Efficient CO2 prediction helps addressing issues of climate change by providing data for policy decisions and allowing for better tracking of trends. Moreover, alternative computing methodologies that reduce energy consumption and carbon footprint are central to sustainable computing. My second research direction focuses on efficient modeling of CO2 dynamics and mitigation of computing wastage.
 
-My work includes:
+Current themes include:
 
 - **Data-driven modeling of carbon dynamics:** End-to-end pipelines and deep-learning models for detecting and predicting rain-induced carbon dioxide pulses from global sensor data.
 - **Correlated attention for scientific time series:** Attention mechanisms designed to capture cross-feature dependencies among variables such as temperature, precipitation, and humidity.
@@ -38,9 +38,9 @@ This work has appeared in *Nature Geoscience*, IEEE ICASSP, IEEE ISIT, and work 
 
 ## Optimization for machine learning
 
-My third research direction develops efficient optimization methods for machine-learning applications deployed across modern computing systems.
+ML applications are deployed either independently or mutually at different layers in the application level of modern computing ecosystems. My third research direction focuses on optimizing various aspects of these ML applications, ranging from theoretical algorithms for metric computation to secure and efficient learning in distributed systems.
 
-Key topics include:
+Current themes include:
 
 - **Computational optimal transport:** Algorithms for robust, unbalanced, and partial optimal transport, with applications to transfer learning, computer vision, and point-cloud registration.
 - **Efficient and secure distributed learning:** Scalable training methods for federated learning and foundation-model adaptation, including secure federated XGBoost and few-shot action recognition.
