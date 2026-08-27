@@ -1,64 +1,34 @@
 ---
-layout: archive
-title: "CV"
 permalink: /cv/
+title: "Curriculum Vitae"
 author_profile: true
-redirect_from:
-  - /resume
 ---
 
-{% include base_path %}
+[Download CV as PDF](/files/Quang_Minh_Nguyen_CV.pdf){: .btn .btn--primary}
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+## Education
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+**Massachusetts Institute of Technology**
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+Ph.D. student in Electrical Engineering and Computer Science, 2020-present
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+Advisor: Professor Eytan H. Modiano
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+**Massachusetts Institute of Technology**
+
+S.M. in Electrical Engineering and Computer Science, 2022
+
+Thesis: *Optimal Control for Wireless Software Defined Networks: Theory and Implementation*
+
+**National University of Singapore**
+
+B.S. (Honors), double degree in Computer Science and Applied Mathematics, 2020
+
+## Research interests
+
+- Architecture and optimal control for next-generation networks
+- AI for science and sustainable computing
+- Optimization for machine learning
+- Distributed systems, scientific computing, and secure learning
+
+For publications, teaching, mentoring, and professional service, please use the corresponding pages in the navigation menu or download the full CV above.
