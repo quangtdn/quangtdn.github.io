@@ -37,3 +37,49 @@
     "layout/sidebar",
     "layout/json_cv"
 ;
+
+/* Site-specific refinements. */
+.author__content,
+.author__urls li,
+.page__content {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.research-overview {
+  margin: 1.75rem 0 2.25rem;
+}
+
+.research-overview svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid rgba(120, 130, 140, 0.22);
+  border-radius: 0.75rem;
+  background: #fbfcfd;
+  box-shadow: 0 0.35rem 1.2rem rgba(20, 35, 55, 0.08);
+}
+
+.research-overview__caption {
+  margin: 0.65rem 0 0;
+  color: #65717e;
+  font-size: 0.78em;
+  line-height: 1.45;
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .research-overview {
+    overflow-x: auto;
+    padding-bottom: 0.35rem;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .research-overview svg {
+    min-width: 820px;
+  }
+
+  .research-overview__caption {
+    text-align: left;
+  }
+}

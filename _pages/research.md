@@ -6,7 +6,10 @@ author_profile: true
 
 My research develops algorithmic foundations for decision-making and computation across modern computing and communication ecosystems. I work across system and application layers, connecting rigorous analysis with deployable architectures and real-world data.
 
-[Download research statement](/files/Quang_Minh_Nguyen_Research_Statement.pdf){: .btn .btn--primary}
+<div class="research-overview" role="figure" aria-labelledby="research-overview-caption">
+  {% include research-overview.svg %}
+  <p id="research-overview-caption" class="research-overview__caption">Research overview. Citation tags link directly to the corresponding publication pages.</p>
+</div>
 
 ## Architecture and optimal control for next-generation networks
 

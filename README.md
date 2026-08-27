@@ -11,9 +11,8 @@ Source files for [quangtdn.github.io](https://quangtdn.github.io), built with th
 - `_pages/publications.md`: publication list
 - `_pages/teaching.md`: teaching and mentoring
 - `_pages/service.md`: professional service
-- `_pages/cv.md`: CV landing page
-- `files/Quang_Minh_Nguyen_CV.pdf`: public CV
-- `files/Quang_Minh_Nguyen_Research_Statement.pdf`: research statement
+- `_pages/cv.md`: web-based CV summary (the private PDF CV is not included)
+- `_includes/research-overview.svg`: interactive research overview adapted from the research statement
 
 ## Updating the site
 

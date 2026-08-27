@@ -21,3 +21,7 @@ package-lock.json
 
 # Ignore files created by MacOS
 .DS_Store
+
+# Keep private academic documents out of the public website
+files/Quang_Minh_Nguyen_CV.pdf
+files/Quang_Minh_Nguyen_Research_Statement.pdf

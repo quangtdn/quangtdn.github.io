@@ -13,7 +13,7 @@ My research lies at the intersection of network control, optimization, and machi
 
 More broadly, I enjoy working on problems where new algorithmic ideas can directly improve the reliability, efficiency, and sustainability of real systems. My work has taken me from distributed wireless networks and strategic queueing systems to scientific time-series modeling, fault-tolerant computing, optimal transport, and secure distributed learning.
 
-[Research overview](/research/){: .btn .btn--primary} [Publications](/publications/){: .btn} [Download CV](/files/Quang_Minh_Nguyen_CV.pdf){: .btn}
+[Research overview](/research/){: .btn .btn--primary} [Publications](/publications/){: .btn} [Web CV](/cv/){: .btn}
 
 ## News
 
