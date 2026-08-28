@@ -46,6 +46,19 @@
   overflow-wrap: anywhere;
 }
 
+.page__content p,
+.page__content li {
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+@media (min-width: 57.8125em) {
+  .page {
+    padding-right: 13.5593220339%;
+    padding-left: 7.6271186441%;
+  }
+}
+
 .research-overview {
   width: 116%;
   margin: 1.75rem -8% 2.25rem;
@@ -59,11 +72,6 @@
   border-radius: 0.75rem;
   background: #fbfcfd;
   box-shadow: 0 0.35rem 1.2rem rgba(20, 35, 55, 0.08);
-}
-
-.research-page > p {
-  text-align: justify;
-  text-justify: inter-word;
 }
 
 .research-pillars {
@@ -98,6 +106,18 @@
 }
 
 .research-pillar--ml {
+  color: #226f35;
+}
+
+.research-heading--nextg {
+  color: #005f8f;
+}
+
+.research-heading--ai {
+  color: #a84f0a;
+}
+
+.research-heading--ml {
   color: #226f35;
 }
 

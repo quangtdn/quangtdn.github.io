@@ -22,33 +22,35 @@ These interdisciplinary research endeavors advance the core pillars of large-sca
   {% include research-overview.svg %}
 </div>
 
-## Architecture and optimal control for next-generation networks
+## Architecture and Optimal Control for Next-Generation Networks
+{: .research-heading .research-heading--nextg }
 
 Classical optimal network control algorithms were often tailored to traditional architectures and relied on simplified assumptions about network requirements and conditions. However, the emergence of large-scale NextG networks with new architectures and stringent performance demands has rendered many conventional approaches to network management ineffective for real-world deployment. My first research direction focuses on developing algorithms that align with modern network architectures, are capable of handling complex and dynamic environments, and remain robust even in the presence of strategic behaviors.
 
 Current themes include:
 
 - **Distributed wireless software-defined networking:** Control architectures and throughput-optimal algorithms for efficient routing, scheduling, and controller coordination across distributed wireless SDN domains. [[TON '25]](https://doi.org/10.1109/TON.2025.3560605), [[Allerton '24]](https://doi.org/10.1109/Allerton63246.2024.10735302), [[IFIP '24]](https://dl.ifip.org/db/conf/networking/networking2024/1570991802.pdf), [[MILCOM '22]](https://doi.org/10.1109/MILCOM55135.2022.10017713).
-- **QoS-aware network control:** A unified QoS framework supporting heterogeneous application requirements—including throughput, delay, delivery ratio, and deadline constraints—alongside adaptive, throughput-optimal control algorithms for wireless networks operating under nonstationarity or partial observability. [[TON '25]](https://arxiv.org/abs/2509.01694), [[MobiHoc '25]](https://doi.org/10.1145/3704413.3764414), [[TON '24]](https://doi.org/10.1109/TNET.2023.3307684), [[MobiHoc '23]](https://doi.org/10.1145/3565287.3610258).
+- **QoS-aware network control:** A unified QoS framework supporting heterogeneous application requirements—including throughput, delay, delivery ratio, and deadline constraints—alongside adaptive, throughput-optimal control algorithms for wireless networks operating under nonstationarity and partial observability. [[TON '25]](https://arxiv.org/abs/2509.01694), [[MobiHoc '25]](https://doi.org/10.1145/3704413.3764414), [[TON '24]](https://doi.org/10.1109/TNET.2023.3307684), [[MobiHoc '23]](https://doi.org/10.1145/3565287.3610258).
 - **Strategic queueing systems:** Incentive-aware control and resource allocation for queueing networks with self-interested users. [[POMACS '26]](https://dl.acm.org/doi/abs/10.1145/3788103).
 
-## AI for science and sustainable computing
+## AI for Science and Sustainable Computing
+{: .research-heading .research-heading--ai }
 
 Massive data processing from data centers and large AI models has led to a surge in energy consumption and global CO2 emissions, thereby raising concerns about the environmental impact and contribution to climate change. Efficient CO2 prediction helps addressing issues of climate change by providing data for policy decisions and allowing for better tracking of trends. Moreover, alternative computing methodologies that reduce energy consumption and carbon footprint are central to sustainable computing. My second research direction focuses on efficient modeling of CO2 dynamics and mitigation of computing wastage.
 
 Current themes include:
 
-- **Data-driven modeling of carbon dynamics:** End-to-end pipelines and deep-learning models for detecting and predicting rain-induced carbon dioxide pulses from global sensor data. [[Nature Geoscience '25]](https://doi.org/10.1038/s41561-025-01754-9).
-- **Correlated attention for scientific time series:** Attention mechanisms designed to capture cross-feature dependencies among variables such as temperature, precipitation, and humidity. [[ICASSP '25]](https://doi.org/10.1109/ICASSP49660.2025.10889540).
+- **Machine learning for scientific time series:** End-to-end data pipelines and deep-learning models for detecting and predicting rain-induced carbon dioxide pulses from global sensor data, together with Transformer models using correlated attention to capture instantaneous and lagged dependencies across environmental variables. [[Nature Geoscience '25]](https://doi.org/10.1038/s41561-025-01754-9), [[ICASSP '25]](https://doi.org/10.1109/ICASSP49660.2025.10889540).
 - **Fault-tolerant scientific computing:** Coded-computing methods for resilient QR factorization and linear-system solving in high-performance computing systems. [[SISC '26]](https://arxiv.org/abs/2311.11943), [[ISIT '20]](https://doi.org/10.1109/ISIT44484.2020.9173985), [[RIVF '20]](https://doi.org/10.1109/RIVF48685.2020.9140785).
 
-## Optimization for machine learning
+## Optimization for Machine Learning
+{: .research-heading .research-heading--ml }
 
 ML applications are deployed either independently or mutually at different layers in the application level of modern computing ecosystems. My third research direction focuses on optimizing various aspects of these ML applications, ranging from theoretical algorithms for metric computation to secure and efficient learning in distributed systems.
 
 Current themes include:
 
-- **Computational optimal transport:** Algorithms for robust, unbalanced, and partial optimal transport, with applications to transfer learning, computer vision, and point-cloud registration. [[AAAI '24]](https://ojs.aaai.org/index.php/AAAI/article/view/28648), [[JMLR '23]](https://www.jmlr.org/papers/v24/22-1158.html), [[NeurIPS '21]](https://proceedings.neurips.cc/paper_files/paper/2021/hash/b80ba73857eed2a36dc7640e2310055a-Abstract.html).
+- **Computational optimal transport:** Fast, scalable algorithms for robust, unbalanced, and partial transport that handle noisy, incomplete, and imbalanced data, with applications ranging from transfer learning and computer vision to point-cloud registration. [[AAAI '24]](https://ojs.aaai.org/index.php/AAAI/article/view/28648), [[JMLR '23]](https://www.jmlr.org/papers/v24/22-1158.html), [[NeurIPS '21]](https://proceedings.neurips.cc/paper_files/paper/2021/hash/b80ba73857eed2a36dc7640e2310055a-Abstract.html).
 - **Efficient and secure distributed learning:** Scalable training methods for federated learning and foundation-model adaptation, including secure federated XGBoost and few-shot action recognition. [[ICASSP '25]](https://research.ibm.com/publications/foundation-model-and-temporal-priors-guided-transductive-few-shot-action-recognition), [[ICASSP '23]](https://research.ibm.com/publications/scalable-and-secure-federated-xgboost).
 
 </div>
