@@ -52,6 +52,18 @@
   text-justify: inter-word;
 }
 
+.page__title {
+  font-size: 1.85em;
+}
+
+.page__content .bio-section-title {
+  font-size: 1.5em;
+}
+
+.page__content .bio-section-title--experience {
+  margin-top: 3em;
+}
+
 @media (min-width: 57.8125em) {
   .page {
     padding-right: 13.5593220339%;

@@ -13,13 +13,6 @@ My research lies at the intersection of stochastic control, networks, optimizati
 
 More broadly, I enjoy working on problems where new algorithmic ideas can directly improve the reliability, efficiency, and sustainability of real systems. My work has taken me from wireless and queueing systems to machine learning and the design of reliable, secure distributed systems.
 
-## Research interests
-
-- Architecture and optimal control for next-generation networks
-- AI for science and sustainable computing
-- Optimization for machine learning
-- Distributed systems, scientific computing, and secure learning
-
 [Research overview](/research/){: .btn .btn--primary} [Publications](/publications/){: .btn} [Bio](/bio/){: .btn}
 
 ## News

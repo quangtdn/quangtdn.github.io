@@ -8,7 +8,7 @@ For the latest updates, see my [Google Scholar profile](https://scholar.google.c
 
 ## Journal articles
 
-**[J1]** **Q. M. Nguyen** and E. Modiano, "A QoS Framework for Service Provision in Multi-Infrastructure-Sharing Networks," accepted with minor revision to *IEEE/ACM Transactions on Networking*, 2025. <span class="publication-note">[Invited for fast-tracked publication]</span> <a class="publication-paper" href="https://arxiv.org/abs/2509.01694" target="_blank" rel="noopener noreferrer">Paper</a>
+**[J1]** **Q. M. Nguyen** and E. Modiano, "A QoS Framework for Service Provision in Multi-Infrastructure-Sharing Networks," under minor revision at *IEEE/ACM Transactions on Networking*, 2025. <span class="publication-note">[Invited for fast-tracked publication]</span> <a class="publication-paper" href="https://arxiv.org/abs/2509.01694" target="_blank" rel="noopener noreferrer">Paper</a>
 
 **[J2]** **Q. M. Nguyen**, R. Berry, and E. Modiano, "Stochastic Network Utility Maximization in Strategic Queueing Systems: A Game-Theoretic Approach," *Proceedings of the ACM on Measurement and Analysis of Computing Systems*, 2026. <a class="publication-paper" href="https://dl.acm.org/doi/abs/10.1145/3788103" target="_blank" rel="noopener noreferrer">Paper</a>
 
@@ -42,9 +42,9 @@ For the latest updates, see my [Google Scholar profile](https://scholar.google.c
 
 **[C8]** **Q. M. Nguyen** and E. Modiano, "Learning to Schedule in Non-Stationary Wireless Networks With Unknown Statistics," *ACM MobiHoc*, 2023. <a class="publication-paper" href="https://doi.org/10.1145/3565287.3610258" target="_blank" rel="noopener noreferrer">Paper</a>
 
-**[C9]** **Q. M. Nguyen***, N. K. Le*, and L. M. Nguyen, "Scalable and Secure Federated XGBoost," *IEEE ICASSP*, 2023. <a class="publication-paper" href="https://research.ibm.com/publications/scalable-and-secure-federated-xgboost" target="_blank" rel="noopener noreferrer">Paper</a>
+**[C9]** **Q. M. Nguyen**<sup>&#42;</sup>, N. K. Le<sup>&#42;</sup>, and L. M. Nguyen, "Scalable and Secure Federated XGBoost," *IEEE ICASSP*, 2023. <a class="publication-paper" href="https://research.ibm.com/publications/scalable-and-secure-federated-xgboost" target="_blank" rel="noopener noreferrer">Paper</a>
 
-**[C10]** **Q. M. Nguyen**, M. S. Rahman, X. Fu, S. Kompella, J. Macker, and E. Modiano, "An Optimal Network Control Framework for Wireless SDN: From Theory to Implementation," *IEEE MILCOM*, 2022. <a class="publication-paper" href="https://doi.org/10.1109/MILCOM55135.2022.10017713" target="_blank" rel="noopener noreferrer">Paper</a>
+**[C10]** **Q. M. Nguyen**<sup>&#42;</sup>, M. S. Rahman<sup>&#42;</sup>, X. Fu, S. Kompella, J. Macker, and E. Modiano, "An Optimal Network Control Framework for Wireless SDN: From Theory to Implementation," *IEEE MILCOM*, 2022. <a class="publication-paper" href="https://doi.org/10.1109/MILCOM55135.2022.10017713" target="_blank" rel="noopener noreferrer">Paper</a>
 
 **[C11]** K. Le, H. Nguyen, **Q. M. Nguyen**, N. Ho, T. Pham, and H. Bui, "On Robust Optimal Transport: Computational Complexity and Barycenter Computation," *NeurIPS*, 2021. <a class="publication-paper" href="https://proceedings.neurips.cc/paper_files/paper/2021/hash/b80ba73857eed2a36dc7640e2310055a-Abstract.html" target="_blank" rel="noopener noreferrer">Paper</a>
 
