@@ -4,11 +4,22 @@ title: "Research"
 author_profile: true
 ---
 
-My research develops algorithmic foundations for decision-making and computation across modern computing and communication ecosystems. I work across system and application layers, connecting rigorous analysis with deployable architectures and real-world data.
+<div class="research-page" markdown="1">
 
-<div class="research-overview" role="figure" aria-labelledby="research-overview-caption">
+Large-scale heterogeneous systems form the backbone of modern society—from wireless infrastructure and data centers to edge devices and scientific sensors. The rapid advancement of underlying technologies, coupled with the stringent requirements of data-intensive applications, calls for new algorithmic developments to support emerging Next-Generation (NextG) systems.
+
+My research develops *algorithmic foundations for decision-making and computation across all layers of modern computing and communication ecosystems*, comprising three main directions:
+
+<ol class="research-pillars">
+  <li><strong class="research-pillar research-pillar--nextg">Architectural Design and Optimal Control for NextG Networks</strong>, including 5G/6G systems, software-defined networks (SDN), and multi-infrastructure sharing;</li>
+  <li><strong class="research-pillar research-pillar--ai">Artificial Intelligence (AI) for Science and Sustainable Computing</strong>, with a focus on data-driven modeling of CO<sub>2</sub> dynamics and reduction of carbon footprints in large-scale computing systems;</li>
+  <li><strong class="research-pillar research-pillar--ml">Optimization for Machine Learning (ML) Applications</strong> deployed in modern computing and networking systems.</li>
+</ol>
+
+These interdisciplinary research endeavors advance the core pillars of large-scale modern systems. In particular, such exemplary systems increasingly rely on distributed SDN management operating over 5G/6G-integrated communication networks that interconnect diverse components—including edge devices, sensors, and computing systems—to enable intelligent, sustainable, and adaptive operation at scale.
+
+<div class="research-overview" role="figure">
   {% include research-overview.svg %}
-  <p id="research-overview-caption" class="research-overview__caption">Research overview. Citation tags link directly to the corresponding publication pages. On smaller screens, scroll horizontally to explore the full figure.</p>
 </div>
 
 ## Architecture and optimal control for next-generation networks
@@ -39,3 +50,5 @@ Current themes include:
 
 - **Computational optimal transport:** Algorithms for robust, unbalanced, and partial optimal transport, with applications to transfer learning, computer vision, and point-cloud registration. [[AAAI '24]](https://ojs.aaai.org/index.php/AAAI/article/view/28648), [[JMLR '23]](https://www.jmlr.org/papers/v24/22-1158.html), [[NeurIPS '21]](https://proceedings.neurips.cc/paper_files/paper/2021/hash/b80ba73857eed2a36dc7640e2310055a-Abstract.html).
 - **Efficient and secure distributed learning:** Scalable training methods for federated learning and foundation-model adaptation, including secure federated XGBoost and few-shot action recognition. [[ICASSP '25]](https://research.ibm.com/publications/foundation-model-and-temporal-priors-guided-transductive-few-shot-action-recognition), [[ICASSP '23]](https://research.ibm.com/publications/scalable-and-secure-federated-xgboost).
+
+</div>
