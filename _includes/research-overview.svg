@@ -14,13 +14,13 @@
 
   <!-- System-level topics and papers. -->
   <rect x="512" y="64" width="274" height="74" rx="3" fill="#dcebf6"/>
-  <text class="topic" x="521" y="76">Distributed Wireless SDN</text>
+  <text class="topic" x="521" y="76">Distributed Wireless Software-Defined Networking</text>
   <a href="https://doi.org/10.1109/TON.2025.3560605" target="_blank" rel="noopener noreferrer" aria-label="IEEE/ACM Transactions on Networking 2025 paper on distributed wireless SDN"><text class="cite blue" x="521" y="87">[TON '25]</text></a>
   <a href="https://doi.org/10.1109/Allerton63246.2024.10735302" target="_blank" rel="noopener noreferrer" aria-label="Allerton 2024 paper on linear-time wireless scheduling"><text class="cite blue" x="568" y="87">[Allerton '24]</text></a>
   <a href="https://dl.ifip.org/db/conf/networking/networking2024/1570991802.pdf" target="_blank" rel="noopener noreferrer" aria-label="IFIP Networking 2024 paper on distributed wireless SDN"><text class="cite blue" x="636" y="87">[IFIP '24]</text></a>
   <a href="https://doi.org/10.1109/MILCOM55135.2022.10017713" target="_blank" rel="noopener noreferrer" aria-label="MILCOM 2022 paper on wireless SDN"><text class="cite blue" x="684" y="87">[MILCOM '22]</text></a>
 
-  <text class="topic" x="521" y="101">QoS for Infrastructure-Sharing Networks</text>
+  <text class="topic" x="521" y="101">QoS-Aware Network Control</text>
   <a href="https://arxiv.org/abs/2509.01694" target="_blank" rel="noopener noreferrer" aria-label="IEEE/ACM Transactions on Networking 2025 paper on quality of service for infrastructure-sharing networks"><text class="cite blue" x="521" y="112">[TON '25]</text></a>
   <a href="https://doi.org/10.1145/3704413.3764414" target="_blank" rel="noopener noreferrer" aria-label="MobiHoc 2025 paper on quality of service for infrastructure-sharing networks"><text class="cite blue" x="568" y="112">[MobiHoc '25]</text></a>
   <a href="https://doi.org/10.1109/TNET.2023.3307684" target="_blank" rel="noopener noreferrer" aria-label="IEEE/ACM Transactions on Networking 2024 paper on partially observable and controllable networks"><text class="cite blue" x="637" y="112">[TON '24]</text></a>

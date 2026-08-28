@@ -34,7 +34,7 @@ For the latest updates, see my [Google Scholar profile](https://scholar.google.c
 
 **[C4]** B. Vu, H. Nguyen, **Q. M. Nguyen**, D. Le, H. Pham, P. L. Nguyen, and L. M. Nguyen, "FTP-FSAR: Foundation Model and Temporal Priors-Guided Transductive Few-Shot Action Recognition," *IEEE ICASSP*, 2025. <a class="publication-paper" href="https://research.ibm.com/publications/foundation-model-and-temporal-priors-guided-transductive-few-shot-action-recognition" target="_blank" rel="noopener noreferrer">Paper</a>
 
-**[C5]** A. D. Nguyen, T. D. Nguyen, **Q. M. Nguyen**, H. H. Nguyen, L. M. Nguyen, and K.-C. Toh, "On Partial Optimal Transport: Duality, Gradient Methods and Infeasibility of Sinkhorn," *AAAI*, 2024, oral presentation. <span class="publication-note">[INFORMS 2024 Undergraduate Operations Research Prize]</span> <a class="publication-paper" href="https://ojs.aaai.org/index.php/AAAI/article/view/28648" target="_blank" rel="noopener noreferrer">Paper</a>
+**[C5]** A. D. Nguyen, T. D. Nguyen, **Q. M. Nguyen**, H. H. Nguyen, L. M. Nguyen, and K.-C. Toh, "On Partial Optimal Transport: Duality, Gradient Methods and Infeasibility of Sinkhorn," *AAAI*, 2024. <span class="publication-note">[Oral presentation]</span> <span class="publication-note">[INFORMS 2024 Undergraduate Operations Research Prize]</span> <a class="publication-paper" href="https://ojs.aaai.org/index.php/AAAI/article/view/28648" target="_blank" rel="noopener noreferrer">Paper</a>
 
 **[C6]** **Q. M. Nguyen** and E. Modiano, "Linear-Time Scheduling for Time-Varying Wireless Networks via Randomization," *IEEE Allerton*, 2024. <a class="publication-paper" href="https://doi.org/10.1109/Allerton63246.2024.10735302" target="_blank" rel="noopener noreferrer">Paper</a>
 
