@@ -8,7 +8,7 @@ For the latest updates, see my [Google Scholar profile](https://scholar.google.c
 
 ## Journal articles
 
-**[J1]** **Q. M. Nguyen** and E. Modiano, "A QoS Framework for Service Provision in Multi-Infrastructure-Sharing Networks," under minor revision at *IEEE/ACM Transactions on Networking*, 2025. <span class="publication-note">[Invited for fast-tracked publication]</span> <a class="publication-paper" href="https://arxiv.org/abs/2509.01694" target="_blank" rel="noopener noreferrer">Paper</a>
+**[J1]** **Q. M. Nguyen** and E. Modiano, "A QoS Framework for Service Provision in Multi-Infrastructure-Sharing Networks," under minor revision at *IEEE/ACM Transactions on Networking*, 2025. <span class="publication-note">[Invited for fast-tracked publication]</span>
 
 **[J2]** **Q. M. Nguyen**, R. Berry, and E. Modiano, "Stochastic Network Utility Maximization in Strategic Queueing Systems: A Game-Theoretic Approach," *Proceedings of the ACM on Measurement and Analysis of Computing Systems*, 2026. <a class="publication-paper" href="https://dl.acm.org/doi/abs/10.1145/3788103" target="_blank" rel="noopener noreferrer">Paper</a>
 

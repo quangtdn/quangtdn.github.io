@@ -18,6 +18,7 @@ More broadly, I enjoy working on problems where new algorithmic ideas can direct
 ## News
 
 - **2026:** Our [paper](https://arxiv.org/abs/2311.11943), "Coded Computing for Fault-Tolerant Parallel Solving of Square Linear Systems via Modified Gram-Schmidt QR Factorization," was accepted for publication in the *SIAM Journal on Scientific Computing*.
+- **2026:** I received **Third Prize** at the **ACM SIGMETRICS 2026 Student Research Contest**.
 - **2026:** Our [work](https://dl.acm.org/doi/abs/10.1145/3788103) on stochastic network utility maximization in strategic queueing systems appeared in *Proceedings of the ACM on Measurement and Analysis of Computing Systems*.
 - **2025:** Our [work](https://doi.org/10.1145/3704413.3764414) on quality-of-service provisioning in multi-infrastructure-sharing networks received the **ACM MobiHoc Best Paper Runner-Up Award**.
 - **2025:** Our *Nature Geoscience* [paper](https://doi.org/10.1038/s41561-025-01754-9) on rain-induced soil carbon emissions was recognized as the **2025 FLUXNET Paper of the Year**.
