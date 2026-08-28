@@ -117,27 +117,21 @@
   text-align: right;
 }
 
-.research-pillar--nextg {
+.research-pillar--nextg,
+.research-heading--nextg,
+.research-theme--nextg {
   color: #005f8f;
 }
 
-.research-pillar--ai {
+.research-pillar--ai,
+.research-heading--ai,
+.research-theme--ai {
   color: #a84f0a;
 }
 
-.research-pillar--ml {
-  color: #226f35;
-}
-
-.research-heading--nextg {
-  color: #005f8f;
-}
-
-.research-heading--ai {
-  color: #a84f0a;
-}
-
-.research-heading--ml {
+.research-pillar--ml,
+.research-heading--ml,
+.research-theme--ml {
   color: #226f35;
 }
 
@@ -147,17 +141,20 @@ html[data-theme="dark"] {
   }
 
   .research-pillar--nextg,
-  .research-heading--nextg {
+  .research-heading--nextg,
+  .research-theme--nextg {
     color: #6ecbff;
   }
 
   .research-pillar--ai,
-  .research-heading--ai {
+  .research-heading--ai,
+  .research-theme--ai {
     color: #ffb36b;
   }
 
   .research-pillar--ml,
-  .research-heading--ml {
+  .research-heading--ml,
+  .research-theme--ml {
     color: #7bdc8d;
   }
 }
