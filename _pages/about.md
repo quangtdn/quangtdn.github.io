@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I'm a Ph.D. student in Electrical Engineering and Computer Science at MIT, where I'm fortunate to be advised by [Prof. Eytan Modiano](https://modiano.mit.edu/). Before coming to MIT, I completed a B.S. (Honors) double degree in Computer Science and Applied Mathematics at the National University of Singapore.
+I'm a Ph.D. student in Electrical Engineering and Computer Science at the Massachusetts Institute of Technology (MIT), where I'm fortunate to be advised by [Prof. Eytan Modiano](https://modiano.mit.edu/). Before coming to MIT, I completed a B.S. (Honors) double degree in Computer Science and Applied Mathematics at the National University of Singapore.
 
 My research lies at the intersection of network control, optimization, and machine learning, with a particular focus on developing rigorous and practical methods for large-scale computing and communication systems. I study next-generation network architectures and control, AI for science and sustainable computing, and optimization methods for machine-learning applications.
 

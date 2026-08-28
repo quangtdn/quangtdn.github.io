@@ -8,7 +8,7 @@ My research develops algorithmic foundations for decision-making and computation
 
 <div class="research-overview" role="figure" aria-labelledby="research-overview-caption">
   {% include research-overview.svg %}
-  <p id="research-overview-caption" class="research-overview__caption">Research overview. Citation tags link directly to the corresponding publication pages.</p>
+  <p id="research-overview-caption" class="research-overview__caption">Research overview. Citation tags link directly to the corresponding publication pages. On smaller screens, scroll horizontally to explore the full figure.</p>
 </div>
 
 ## Architecture and optimal control for next-generation networks

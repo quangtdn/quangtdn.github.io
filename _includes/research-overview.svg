@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 925 350" role="img" aria-labelledby="research-figure-title research-figure-description">
   <title id="research-figure-title">Quang Minh Nguyen's research overview</title>
-  <desc id="research-figure-description">Distributed software-defined networking connects 5G and 6G communication to edge devices, sensors, and computing systems. The research areas are next-generation network control, artificial intelligence for science and sustainable computing, and optimization for machine learning. Linked venue-year tags identify representative papers.</desc>
+  <desc id="research-figure-description">Distributed software-defined networking connects 5G and 6G communication to edge devices, sensors, and computing systems. The research areas are next-generation network control, artificial intelligence for science and sustainable computing, and optimization for machine learning. Linked venue-year tags identify the relevant papers in each category.</desc>
   <style>
     .topic { font: 600 9.4px -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; fill: #111820; }
     .cite { font: 700 8.1px -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; text-decoration: underline; }
@@ -12,18 +12,19 @@
 
   <image href="{{ '/images/research-overview-base.png' | relative_url }}" xlink:href="{{ '/images/research-overview-base.png' | relative_url }}" x="0" y="0" width="925" height="350" preserveAspectRatio="xMidYMid meet"/>
 
-  <!-- System-level topics and representative papers. -->
+  <!-- System-level topics and papers. -->
   <rect x="512" y="64" width="274" height="74" rx="3" fill="#dcebf6"/>
   <text class="topic" x="521" y="76">Distributed Wireless SDN</text>
   <a href="https://doi.org/10.1109/TON.2025.3560605" target="_blank" rel="noopener noreferrer" aria-label="IEEE/ACM Transactions on Networking 2025 paper on distributed wireless SDN"><text class="cite blue" x="521" y="87">[TON '25]</text></a>
-  <a href="https://doi.org/10.1109/Allerton63246.2024.10735302" target="_blank" rel="noopener noreferrer" aria-label="Allerton 2024 paper on linear-time wireless scheduling"><text class="cite blue" x="570" y="87">[Allerton '24]</text></a>
-  <a href="https://doi.org/10.1109/MILCOM55135.2022.10017713" target="_blank" rel="noopener noreferrer" aria-label="MILCOM 2022 paper on wireless SDN"><text class="cite blue" x="638" y="87">[MILCOM '22]</text></a>
+  <a href="https://doi.org/10.1109/Allerton63246.2024.10735302" target="_blank" rel="noopener noreferrer" aria-label="Allerton 2024 paper on linear-time wireless scheduling"><text class="cite blue" x="568" y="87">[Allerton '24]</text></a>
+  <a href="https://dl.ifip.org/db/conf/networking/networking2024/1570991802.pdf" target="_blank" rel="noopener noreferrer" aria-label="IFIP Networking 2024 paper on distributed wireless SDN"><text class="cite blue" x="636" y="87">[IFIP '24]</text></a>
+  <a href="https://doi.org/10.1109/MILCOM55135.2022.10017713" target="_blank" rel="noopener noreferrer" aria-label="MILCOM 2022 paper on wireless SDN"><text class="cite blue" x="684" y="87">[MILCOM '22]</text></a>
 
   <text class="topic" x="521" y="101">QoS for Infrastructure-Sharing Networks</text>
-  <a href="https://doi.org/10.1145/3704413.3764414" target="_blank" rel="noopener noreferrer" aria-label="MobiHoc 2025 paper on quality of service for infrastructure-sharing networks"><text class="cite blue" x="521" y="112">[MobiHoc '25]</text></a>
-  <a href="https://doi.org/10.1109/TNET.2023.3307684" target="_blank" rel="noopener noreferrer" aria-label="IEEE/ACM Transactions on Networking 2024 paper on partially observable and controllable networks"><text class="cite blue" x="590" y="112">[TON '24]</text></a>
-  <a href="https://doi.org/10.1145/3565287.3610258" target="_blank" rel="noopener noreferrer" aria-label="MobiHoc 2023 paper on learning to schedule in non-stationary wireless networks"><text class="cite blue" x="638" y="112">[MobiHoc '23]</text></a>
-
+  <a href="https://arxiv.org/abs/2509.01694" target="_blank" rel="noopener noreferrer" aria-label="IEEE/ACM Transactions on Networking 2025 paper on quality of service for infrastructure-sharing networks"><text class="cite blue" x="521" y="112">[TON '25]</text></a>
+  <a href="https://doi.org/10.1145/3704413.3764414" target="_blank" rel="noopener noreferrer" aria-label="MobiHoc 2025 paper on quality of service for infrastructure-sharing networks"><text class="cite blue" x="568" y="112">[MobiHoc '25]</text></a>
+  <a href="https://doi.org/10.1109/TNET.2023.3307684" target="_blank" rel="noopener noreferrer" aria-label="IEEE/ACM Transactions on Networking 2024 paper on partially observable and controllable networks"><text class="cite blue" x="637" y="112">[TON '24]</text></a>
+  <a href="https://doi.org/10.1145/3565287.3610258" target="_blank" rel="noopener noreferrer" aria-label="MobiHoc 2023 paper on learning to schedule in non-stationary wireless networks"><text class="cite blue" x="684" y="112">[MobiHoc '23]</text></a>
   <text class="topic" x="521" y="126">Strategic Queueing Systems</text>
   <a href="https://dl.acm.org/doi/abs/10.1145/3788103" target="_blank" rel="noopener noreferrer" aria-label="POMACS 2026 paper on strategic queueing systems"><text class="cite blue" x="521" y="137">[POMACS '26]</text></a>
 
@@ -36,6 +37,7 @@
   <text class="topic" x="420" y="315">Reliable Scientific Computing</text>
   <a href="https://arxiv.org/abs/2311.11943" target="_blank" rel="noopener noreferrer" aria-label="SISC 2026 paper on fault-tolerant parallel QR decomposition"><text class="cite orange" x="420" y="326">[SISC '26]</text></a>
   <a href="https://doi.org/10.1109/ISIT44484.2020.9173985" target="_blank" rel="noopener noreferrer" aria-label="ISIT 2020 paper on coded QR decomposition"><text class="cite orange" x="466" y="326">[ISIT '20]</text></a>
+  <a href="https://doi.org/10.1109/RIVF48685.2020.9140785" target="_blank" rel="noopener noreferrer" aria-label="RIVF 2020 paper on runtime error measurement in large-scale computational simulations"><text class="cite orange" x="509" y="326">[RIVF '20]</text></a>
 
   <!-- Application-level optimization and distributed-learning topics. -->
   <rect x="672" y="278" width="242" height="54" rx="2" fill="#e3f3da"/>
