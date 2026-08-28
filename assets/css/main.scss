@@ -133,6 +133,23 @@
   color: #226f35;
 }
 
+html[data-theme="dark"] {
+  .research-pillar--nextg,
+  .research-heading--nextg {
+    color: #6ecbff;
+  }
+
+  .research-pillar--ai,
+  .research-heading--ai {
+    color: #ffb36b;
+  }
+
+  .research-pillar--ml,
+  .research-heading--ml {
+    color: #7bdc8d;
+  }
+}
+
 .publication-note {
   color: #1769aa;
   font-weight: 600;
