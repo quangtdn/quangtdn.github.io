@@ -18,8 +18,9 @@ My research develops *algorithmic foundations for decision-making and computatio
 
 These interdisciplinary research endeavors advance the core pillars of large-scale modern systems. In particular, such exemplary systems increasingly rely on distributed SDN management operating over 5G/6G-integrated communication networks that interconnect diverse components—including edge devices, sensors, and computing systems—to enable intelligent, sustainable, and adaptive operation at scale.
 
-<div class="research-overview" role="figure">
+<div class="research-overview" role="figure" aria-labelledby="research-overview-caption">
   {% include research-overview.svg %}
+  <p id="research-overview-caption" class="research-overview__caption">Research overview. Citation tags link directly to the corresponding publication pages. On smaller screens, scroll horizontally to explore the full figure.</p>
 </div>
 
 ## Architecture and Optimal Control for Next-Generation Networks

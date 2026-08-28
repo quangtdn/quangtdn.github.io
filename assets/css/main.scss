@@ -86,6 +86,14 @@
   box-shadow: 0 0.35rem 1.2rem rgba(20, 35, 55, 0.08);
 }
 
+.research-overview__caption {
+  margin: 0.65rem 0 0;
+  color: #65717e;
+  font-size: 0.78em;
+  line-height: 1.45;
+  text-align: center;
+}
+
 .research-pillars {
   counter-reset: research-pillar;
   margin-left: 0;
@@ -134,6 +142,10 @@
 }
 
 html[data-theme="dark"] {
+  .research-overview__caption {
+    color: #d2d7dc;
+  }
+
   .research-pillar--nextg,
   .research-heading--nextg {
     color: #6ecbff;
@@ -188,6 +200,10 @@ html[data-theme="dark"] {
 
   .research-overview svg {
     min-width: 820px;
+  }
+
+  .research-overview__caption {
+    text-align: left;
   }
 
 }
