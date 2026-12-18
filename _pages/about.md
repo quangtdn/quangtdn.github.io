@@ -17,7 +17,7 @@ More broadly, I enjoy working on problems where new algorithmic ideas can direct
 
 ## News
 
-- **2027:** Our [paper](https://arxiv.org/abs/2512.05958), "MaxShapley: Towards Fair Context Attribution for Generative Search," was accepted to the *International Conference on Learning Representations (ICLR 2027)*.
+- **2026:** Our [paper](https://arxiv.org/abs/2512.05958), "MaxShapley: Towards Fair Context Attribution for Generative Search," was accepted to the *International Conference on Learning Representations (ICLR 2027)*.
 - **2026:** Our [paper](https://arxiv.org/abs/2311.11943), "Coded Computing for Fault-Tolerant Parallel Solving of Square Linear Systems via Modified Gram-Schmidt QR Factorization," was accepted for publication in the *SIAM Journal on Scientific Computing*.
 - **2026:** I received **Third Prize** at the **ACM SIGMETRICS 2026 Student Research Contest**.
 - **2026:** Our [work](https://dl.acm.org/doi/abs/10.1145/3788103) on stochastic network utility maximization in strategic queueing systems appeared in *Proceedings of the ACM on Measurement and Analysis of Computing Systems*.

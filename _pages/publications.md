@@ -24,37 +24,37 @@ For the latest updates, see my [Google Scholar profile](https://scholar.google.c
 
 ## Preprints and submissions
 
-**[C1]** **Q. M. Nguyen** and E. Modiano, "Network Optimization Under Average Delay Constraints," submitted to *IEEE/ACM Transactions on Networking*. <a class="publication-paper" href="https://www.dropbox.com/scl/fi/741gdwuyrwski7of907gm/bounded_queue_infocom-17.pdf?rlkey=cpyb9oey0rytou3frhpsvumbe&amp;dl=0" target="_blank" rel="noopener noreferrer">Paper</a>
+**[S1]** **Q. M. Nguyen** and E. Modiano, "Network Optimization Under Average Delay Constraints," submitted to *IEEE/ACM Transactions on Networking*. <a class="publication-paper" href="https://www.dropbox.com/scl/fi/741gdwuyrwski7of907gm/bounded_queue_infocom-17.pdf?rlkey=cpyb9oey0rytou3frhpsvumbe&amp;dl=0" target="_blank" rel="noopener noreferrer">Paper</a>
 
 ## Conference and workshop papers
 
-**[C2]** S. Patel, M. Zhou, **Q. M. Nguyen**, and G. Fanti, "MaxShapley: Towards Fair Context Attribution for Generative Search," *International Conference on Learning Representations (ICLR)*, 2027. <a class="publication-paper" href="https://arxiv.org/abs/2512.05958" target="_blank" rel="noopener noreferrer">Paper</a>
+**[C1]** S. Patel, M. Zhou, **Q. M. Nguyen**, and G. Fanti, "MaxShapley: Towards Fair Context Attribution for Generative Search," *International Conference on Learning Representations (ICLR)*, 2027. <a class="publication-paper" href="https://arxiv.org/abs/2512.05958" target="_blank" rel="noopener noreferrer">Paper</a>
 
-**[C3]** **Q. M. Nguyen** and E. Modiano, "A QoS Framework for Service Provision in Multi-Infrastructure-Sharing Networks," *ACM MobiHoc*, 2025. <span class="publication-note">[ACM MobiHoc 2025 Best Paper Runner-Up Award]</span> <a class="publication-paper" href="https://doi.org/10.1145/3704413.3764414" target="_blank" rel="noopener noreferrer">Paper</a>
+**[C2]** **Q. M. Nguyen** and E. Modiano, "A QoS Framework for Service Provision in Multi-Infrastructure-Sharing Networks," *ACM MobiHoc*, 2025. <span class="publication-note">[ACM MobiHoc 2025 Best Paper Runner-Up Award]</span> <a class="publication-paper" href="https://doi.org/10.1145/3704413.3764414" target="_blank" rel="noopener noreferrer">Paper</a>
 
-**[C4]** **Q. M. Nguyen**, L. M. Nguyen, and S. Das, "Correlated Attention in Transformers for Multivariate Time Series," *IEEE ICASSP*, 2025. <a class="publication-paper" href="https://arxiv.org/abs/2311.11959" target="_blank" rel="noopener noreferrer">Paper</a>
+**[C3]** **Q. M. Nguyen**, L. M. Nguyen, and S. Das, "Correlated Attention in Transformers for Multivariate Time Series," *IEEE ICASSP*, 2025. <a class="publication-paper" href="https://arxiv.org/abs/2311.11959" target="_blank" rel="noopener noreferrer">Paper</a>
 
-**[C5]** B. Vu, H. Nguyen, **Q. M. Nguyen**, D. Le, H. Pham, P. L. Nguyen, and L. M. Nguyen, "FTP-FSAR: Foundation Model and Temporal Priors-Guided Transductive Few-Shot Action Recognition," *IEEE ICASSP*, 2025. <a class="publication-paper" href="https://research.ibm.com/publications/foundation-model-and-temporal-priors-guided-transductive-few-shot-action-recognition" target="_blank" rel="noopener noreferrer">Paper</a>
+**[C4]** B. Vu, H. Nguyen, **Q. M. Nguyen**, D. Le, H. Pham, P. L. Nguyen, and L. M. Nguyen, "FTP-FSAR: Foundation Model and Temporal Priors-Guided Transductive Few-Shot Action Recognition," *IEEE ICASSP*, 2025. <a class="publication-paper" href="https://research.ibm.com/publications/foundation-model-and-temporal-priors-guided-transductive-few-shot-action-recognition" target="_blank" rel="noopener noreferrer">Paper</a>
 
-**[C6]** A. D. Nguyen, T. D. Nguyen, **Q. M. Nguyen**, H. H. Nguyen, L. M. Nguyen, and K.-C. Toh, "On Partial Optimal Transport: Duality, Gradient Methods and Infeasibility of Sinkhorn," *AAAI*, 2024. <span class="publication-note">[Oral presentation]</span> <span class="publication-note">[INFORMS 2024 Undergraduate Operations Research Prize]</span> <a class="publication-paper" href="https://ojs.aaai.org/index.php/AAAI/article/view/28648" target="_blank" rel="noopener noreferrer">Paper</a>
+**[C5]** A. D. Nguyen, T. D. Nguyen, **Q. M. Nguyen**, H. H. Nguyen, L. M. Nguyen, and K.-C. Toh, "On Partial Optimal Transport: Duality, Gradient Methods and Infeasibility of Sinkhorn," *AAAI*, 2024. <span class="publication-note">[Oral presentation]</span> <span class="publication-note">[INFORMS 2024 Undergraduate Operations Research Prize]</span> <a class="publication-paper" href="https://ojs.aaai.org/index.php/AAAI/article/view/28648" target="_blank" rel="noopener noreferrer">Paper</a>
 
-**[C7]** **Q. M. Nguyen** and E. Modiano, "Linear-Time Scheduling for Time-Varying Wireless Networks via Randomization," *IEEE Allerton*, 2024. <a class="publication-paper" href="https://doi.org/10.1109/Allerton63246.2024.10735302" target="_blank" rel="noopener noreferrer">Paper</a>
+**[C6]** **Q. M. Nguyen** and E. Modiano, "Linear-Time Scheduling for Time-Varying Wireless Networks via Randomization," *IEEE Allerton*, 2024. <a class="publication-paper" href="https://doi.org/10.1109/Allerton63246.2024.10735302" target="_blank" rel="noopener noreferrer">Paper</a>
 
-**[C8]** **Q. M. Nguyen** and E. Modiano, "Optimal Control for Distributed Wireless SDN," *IFIP Networking*, 2024. <a class="publication-paper" href="https://dl.ifip.org/db/conf/networking/networking2024/1570991802.pdf" target="_blank" rel="noopener noreferrer">Paper</a>
+**[C7]** **Q. M. Nguyen** and E. Modiano, "Optimal Control for Distributed Wireless SDN," *IFIP Networking*, 2024. <a class="publication-paper" href="https://dl.ifip.org/db/conf/networking/networking2024/1570991802.pdf" target="_blank" rel="noopener noreferrer">Paper</a>
 
-**[C9]** **Q. M. Nguyen** and E. Modiano, "Learning to Schedule in Non-Stationary Wireless Networks With Unknown Statistics," *ACM MobiHoc*, 2023. <a class="publication-paper" href="https://doi.org/10.1145/3565287.3610258" target="_blank" rel="noopener noreferrer">Paper</a>
+**[C8]** **Q. M. Nguyen** and E. Modiano, "Learning to Schedule in Non-Stationary Wireless Networks With Unknown Statistics," *ACM MobiHoc*, 2023. <a class="publication-paper" href="https://doi.org/10.1145/3565287.3610258" target="_blank" rel="noopener noreferrer">Paper</a>
 
-**[C10]** **Q. M. Nguyen**<sup>&#42;</sup>, N. K. Le<sup>&#42;</sup>, and L. M. Nguyen, "Scalable and Secure Federated XGBoost," *IEEE ICASSP*, 2023. <a class="publication-paper" href="https://research.ibm.com/publications/scalable-and-secure-federated-xgboost" target="_blank" rel="noopener noreferrer">Paper</a>
+**[C9]** **Q. M. Nguyen**<sup>&#42;</sup>, N. K. Le<sup>&#42;</sup>, and L. M. Nguyen, "Scalable and Secure Federated XGBoost," *IEEE ICASSP*, 2023. <a class="publication-paper" href="https://research.ibm.com/publications/scalable-and-secure-federated-xgboost" target="_blank" rel="noopener noreferrer">Paper</a>
 
-**[C11]** **Q. M. Nguyen**<sup>&#42;</sup>, M. S. Rahman<sup>&#42;</sup>, X. Fu, S. Kompella, J. Macker, and E. Modiano, "An Optimal Network Control Framework for Wireless SDN: From Theory to Implementation," *IEEE MILCOM*, 2022. <a class="publication-paper" href="https://doi.org/10.1109/MILCOM55135.2022.10017713" target="_blank" rel="noopener noreferrer">Paper</a>
+**[C10]** **Q. M. Nguyen**<sup>&#42;</sup>, M. S. Rahman<sup>&#42;</sup>, X. Fu, S. Kompella, J. Macker, and E. Modiano, "An Optimal Network Control Framework for Wireless SDN: From Theory to Implementation," *IEEE MILCOM*, 2022. <a class="publication-paper" href="https://doi.org/10.1109/MILCOM55135.2022.10017713" target="_blank" rel="noopener noreferrer">Paper</a>
 
-**[C12]** K. Le, H. Nguyen, **Q. M. Nguyen**, N. Ho, T. Pham, and H. Bui, "On Robust Optimal Transport: Computational Complexity and Barycenter Computation," *NeurIPS*, 2021. <a class="publication-paper" href="https://proceedings.neurips.cc/paper_files/paper/2021/hash/b80ba73857eed2a36dc7640e2310055a-Abstract.html" target="_blank" rel="noopener noreferrer">Paper</a>
+**[C11]** K. Le, H. Nguyen, **Q. M. Nguyen**, N. Ho, T. Pham, and H. Bui, "On Robust Optimal Transport: Computational Complexity and Barycenter Computation," *NeurIPS*, 2021. <a class="publication-paper" href="https://proceedings.neurips.cc/paper_files/paper/2021/hash/b80ba73857eed2a36dc7640e2310055a-Abstract.html" target="_blank" rel="noopener noreferrer">Paper</a>
 
-**[C13]** **Q. M. Nguyen**, H. Jeong, and P. Grover, "Coded QR Decomposition," *IEEE ISIT*, 2020. <a class="publication-paper" href="https://doi.org/10.1109/ISIT44484.2020.9173985" target="_blank" rel="noopener noreferrer">Paper</a>
+**[C12]** **Q. M. Nguyen**, H. Jeong, and P. Grover, "Coded QR Decomposition," *IEEE ISIT*, 2020. <a class="publication-paper" href="https://doi.org/10.1109/ISIT44484.2020.9173985" target="_blank" rel="noopener noreferrer">Paper</a>
 
-**[C14]** M. N. Dinh and **Q. M. Nguyen**, "Measurements of Errors in Large-Scale Computational Simulations at Runtime," *IEEE RIVF*, 2020. <a class="publication-paper" href="https://doi.org/10.1109/RIVF48685.2020.9140785" target="_blank" rel="noopener noreferrer">Paper</a>
+**[C13]** M. N. Dinh and **Q. M. Nguyen**, "Measurements of Errors in Large-Scale Computational Simulations at Runtime," *IEEE RIVF*, 2020. <a class="publication-paper" href="https://doi.org/10.1109/RIVF48685.2020.9140785" target="_blank" rel="noopener noreferrer">Paper</a>
 
-**[C15]** **Q. M. Nguyen**, D. Loghin, and T. T. A. Dinh, "Understanding the Scalability of Hyperledger Fabric," BCDL Workshop, *ACM VLDB*, 2019. <a class="publication-paper" href="https://arxiv.org/abs/2107.09886" target="_blank" rel="noopener noreferrer">Paper</a>
+**[C14]** **Q. M. Nguyen**, D. Loghin, and T. T. A. Dinh, "Understanding the Scalability of Hyperledger Fabric," BCDL Workshop, *ACM VLDB*, 2019. <a class="publication-paper" href="https://arxiv.org/abs/2107.09886" target="_blank" rel="noopener noreferrer">Paper</a>
 
 \* Equal contribution.
 
