@@ -28,7 +28,7 @@ For the latest updates, see my [Google Scholar profile](https://scholar.google.c
 
 ## Conference and workshop papers
 
-**[C1]** S. Patel, M. Zhou, **Q. M. Nguyen**, and G. Fanti, "MaxShapley: Towards Fair Context Attribution for Generative Search," *International Conference on Learning Representations (ICLR)*, 2027. <a class="publication-paper" href="https://arxiv.org/abs/2512.05958" target="_blank" rel="noopener noreferrer">Paper</a>
+**[C1]** S. Patel<sup>&#42;</sup>, M. Zhou<sup>&#42;</sup>, **Q. M. Nguyen**, and G. Fanti, "MaxShapley: Towards Fair Context Attribution for Generative Search," *International Conference on Learning Representations (ICLR)*, 2027. <a class="publication-paper" href="https://arxiv.org/abs/2512.05958" target="_blank" rel="noopener noreferrer">Paper</a>
 
 **[C2]** **Q. M. Nguyen** and E. Modiano, "A QoS Framework for Service Provision in Multi-Infrastructure-Sharing Networks," *ACM MobiHoc*, 2025. <span class="publication-note">[ACM MobiHoc 2025 Best Paper Runner-Up Award]</span> <a class="publication-paper" href="https://doi.org/10.1145/3704413.3764414" target="_blank" rel="noopener noreferrer">Paper</a>
 
